@@ -1,0 +1,11 @@
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.AssemblyInfoInputs.cache
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.AssemblyInfo.cs
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.csproj.CoreCompileInputs.cache
+C:\Users\nicol\Downloads\Nuevo\MenuRN\bin\Debug\net9.0\MenuRN.deps.json
+C:\Users\nicol\Downloads\Nuevo\MenuRN\bin\Debug\net9.0\MenuRN.dll
+C:\Users\nicol\Downloads\Nuevo\MenuRN\bin\Debug\net9.0\MenuRN.pdb
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.dll
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\refint\MenuRN.dll
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\MenuRN.pdb
+C:\Users\nicol\Downloads\Nuevo\MenuRN\obj\Debug\net9.0\ref\MenuRN.dll
